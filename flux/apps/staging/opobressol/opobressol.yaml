@@ -6,7 +6,7 @@ metadata:
 spec:
   values:
     image:
-      full: cristianrb/opobressol-api:20261128173033-567172a # {"$imagepolicy": "flux-system:opobressol-service"}
+      full: cristianrb/opobressol-api:20261217063446-1c9c60d # {"$imagepolicy": "flux-system:opobressol-service"}
       pullPolicy: Always
     envSecretName: opobressol-secrets
     # Small Go binary. Memory request = limit so the pod always gets it on this small node.
