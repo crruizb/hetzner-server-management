@@ -6,7 +6,7 @@ metadata:
 spec:
   values:
     image:
-      full: cristianrb/smartnews:20260927155434 # {"$imagepolicy": "flux-system:smart-news-service"}
+      full: cristianrb/smartnews:20261221153446 # {"$imagepolicy": "flux-system:smart-news-service"}
       pullPolicy: Always
     envSecretName: smart-news-secrets
     # JVM runs with -Xmx128m but RSS sits around 380Mi (metaspace, threads, etc.).
