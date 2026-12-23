@@ -7,7 +7,7 @@ spec:
   values:
     image:
       # Flux image automation replaces this with the newest timestamp tag
-      full: cristianrb/opobressol-web:20261223151750-0849bcf # {"$imagepolicy": "flux-system:opobressol-web"}
+      full: cristianrb/opobressol-web:20261223161416-1020d7d # {"$imagepolicy": "flux-system:opobressol-web"}
       pullPolicy: IfNotPresent
     serviceAccount:
       automount: false
